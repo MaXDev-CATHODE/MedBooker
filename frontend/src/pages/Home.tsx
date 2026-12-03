@@ -191,7 +191,7 @@ const Home: React.FC = () => {
         </div>
         
         <div className="max-w-6xl mx-auto mt-16 pt-8 border-t border-white/5 text-[11px] font-light text-slate-500/80 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p>© {new Date().getFullYear()} Klinika Estelle. Wszelkie prawa zastrzeżone.</p>
+          <p>© {new Date().getFullYear()} Klinika Estelle (demo). Realizacja: <a href="https://sentinel-systems.pl/uslugi/programowanie-full-stack/" className="hover:text-champagne underline underline-offset-2 transition-colors">Sentinel Audit Systems</a></p>
           <div className="space-x-6">
             <a href="#" className="hover:text-champagne transition-colors">Polityka Cookies</a>
             <a href="#" className="hover:text-champagne transition-colors">Ochrona Danych</a>
