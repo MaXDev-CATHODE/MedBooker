@@ -283,3 +283,7 @@ MIT — see [LICENSE](LICENSE) for details.
 <p align="center">
   Built with care as a portfolio demonstration of a production-grade booking system.
 </p>
+
+---
+
+Built by **Sentinel Audit Systems** — engineering studio for web apps, integrations and automation: [sentinel-systems.pl/en](https://sentinel-systems.pl/en/)
